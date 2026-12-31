@@ -86,22 +86,20 @@ layout: default
     <strong>Shenzhen Institute of Computing Sciences</strong>,
     working with
     <a href="https://homepages.inf.ed.ac.uk/wenfei/">Prof. Wenfei Fan</a>'s
-    team on <strong>DECIDE</strong>, a project investigating reproducible
+    team on agent-augmented DBMS, investigating reproducible
     and certifiable decisions in agent-augmented databases.
   </p>
 </div>
 
 ## Research
 
-### DECIDE
+### Agent-Augmented DBMS
+*Shenzhen Institute of Computing Sciences · Summer 2026 – Present · Advised by [Prof. Wenfei Fan](你的链接)*  
+<span style="color: #6b7280; font-size: 0.92em;">Manuscript in preparation, targeting SIGMOD (January 2027).</span>
 
-**Reproducible Decisions in Agent-Augmented Databases**
-*Shenzhen Institute of Computing Sciences · Summer 2026 · Ongoing research*
-*Advised by [Prof. Wenfei Fan](https://scholar.google.com/citations?user=u0S6ofAAAAAJ&hl=en)*
+Integrating AI agents into database management systems opens new possibilities for query processing and optimization, yet it also introduces fundamental challenges around predictability and trust. This line of research investigates how a DBMS can retain control over external, agent-generated proposals—verifying what can be safely executed, supporting reproducible execution decisions under a fixed context, and establishing meaningful guarantees on result quality.
 
-AI agents can suggest how to process and query data, but a database must determine which proposals it can execute and what guarantees it can support. DECIDE investigates a database-controlled decision layer that checks external proposals, makes reproducible selections under a fixed decision context, and records evidence for decision replay and result-quality certification.
-
-I have been examining the assumptions behind these mechanisms through related-work analysis and project discussions. A particular focus is when evidence from individual operators supports a guarantee for an entire query combining relational processing, approximate retrieval, and model inference. My planned contribution is to develop worked examples that make these assumptions and their consequences concrete.
+Current work examines the underlying assumptions of these mechanisms across hybrid query pipelines that combine relational processing, approximate retrieval, and model inference, focusing on when operator-level evidence composes into end-to-end guarantees.
 
 ### Compiler Bug Isolation
 
